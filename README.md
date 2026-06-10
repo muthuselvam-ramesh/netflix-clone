@@ -327,5 +327,3 @@ This project is a Netflix-inspired fan/template design and is not affiliated wit
 ## Last Updated
 
 This README was last updated on **June 10, 2026**.
-
-For the latest updates, please visit your project repository.
